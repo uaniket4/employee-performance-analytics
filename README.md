@@ -45,7 +45,7 @@ Repository notes
 
 Outputs
 
-- `outputs/department_kpis.csv`: department-level KPIs (average rating, tasks, total hours, absence rate).
+- [outputs]/(department_kpis.csv): department-level KPIs (average rating, tasks, total hours, absence rate).
 - `outputs/performance_summary.csv`: per-employee aggregates (total tasks, hours, projects, absences, tasks/hour).
 - `outputs/daily_productivity.csv` (created by SQL): day-wise workload and productivity metrics used for sampling plots.
 - `outputs/charts/avg_rating_by_department.png`: bar chart of average department ratings.

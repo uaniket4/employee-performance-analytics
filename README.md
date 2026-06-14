@@ -59,6 +59,16 @@ Project details
 - Visualization: `src/utils.py` contains simple Matplotlib helpers; charts are PNGs written to `outputs/charts/`.
 - Customization: tweak `src/queries.sql` to change KPI definitions, or edit `analyze_performance.py` to produce additional charts or export formats.
 
+Example visualizations
+
+Below are the generated charts (PNG) stored in `outputs/charts/` — they are committed to the repo so GitHub will render them.
+
+![Average Rating by Department](outputs/charts/avg_rating_by_department.png)
+
+![Performance vs Hours (Daily Tasks vs Hours)](outputs/charts/performance_vs_hours.png)
+
+![Task Completion Rate (Tasks per Hour)](outputs/charts/task_completion_rate.png)
+
 If you want me to push this project to a new remote repository, provide the Git remote URL (HTTPS or SSH) and I'll add it and push the initial commit.
 
 ---

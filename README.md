@@ -68,8 +68,5 @@ Below are the generated charts (PNG) stored in `outputs/charts/` — they are co
 ![Performance vs Hours (Daily Tasks vs Hours)](outputs/charts/performance_vs_hours.png)
 
 ![Task Completion Rate (Tasks per Hour)](outputs/charts/task_completion_rate.png)
-
-If you want me to push this project to a new remote repository, provide the Git remote URL (HTTPS or SSH) and I'll add it and push the initial commit.
-
 ---
 Generated with care for reproducible HR analytics.
